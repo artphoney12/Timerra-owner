@@ -1,28 +1,28 @@
 {
   "app": "Timerra",
-  "latestVersion": "1.1.19",
+  "latestVersion": "1.1.20",
   "minSupportedVersion": "0.1.0",
-  "publishedAt": "2026-09-24T12:08:56+07:00",
-  "buildLabel": "v20260924-1150",
+  "publishedAt": "2026-09-28T00:07:45+07:00",
+  "buildLabel": "v20260927-1620",
   "package": {
     "fileName": "Timerra.rar",
-    "url": "https://github.com/artphoney12/Timerra-owner/releases/download/v1.1.19/Timerra.rar",
-    "sha256": "dbdf529d0da70e0bbf788d1261bb91111964ac09f5897ea95d6678fc70fd48ff",
-    "sizeBytes": 96250830,
+    "url": "https://github.com/artphoney12/Timerra-owner/releases/download/v1.1.20/Timerra.rar",
+    "sha256": "da8e84dbf40a79c4fda699240ab6a356472be299a5c289de32eddbacd0da7a9b",
+    "sizeBytes": 96258526,
     "compression": "rar",
     "extractor": "unrar",
     "requiresPassword": true,
     "encryptedFileNames": true
   },
   "tvApk": {
-    "versionName": "1.1.8",
-    "versionCode": 108,
-    "buildLabel": "v20260924-1150",
-    "publishedAt": "2026-09-24T12:08:56+07:00",
+    "versionName": "1.1.9",
+    "versionCode": 109,
+    "buildLabel": "v20260927-1620",
+    "publishedAt": "2026-09-28T00:07:45+07:00",
     "package": {
       "fileName": "TimerraTV-device-owner-debug.apk",
-      "sha256": "82060db02acaf3b1fc454bb7ae82eb2a885c321d9e9194455a3410db837412f9",
-      "sizeBytes": 12007294,
+      "sha256": "ec5093dd35573c1eb5350c496d08c48ef419d1e795ec50d3dcb89a9e2b21dcaf",
+      "sizeBytes": 12488340,
       "compression": "apk",
       "requiresPassword": false,
       "delivery": "server-cache",
@@ -30,9 +30,9 @@
       "serverMetadataPath": "/api/tv/apk-update"
     },
     "notes": [
-      "Tahan Menu selama 3 detik untuk membuka password Exit Absolut pada layar terkunci.",
-      "Satu kali tahan memicu satu dialog; tombol harus dilepas sebelum pemicu berikutnya.",
-      "Password admin dan temporary tetap berlaku; tombol Info dan Settings tidak lagi memicu Exit Absolut."
+      "Tekan OK, OK, Panah Atas, lalu Panah Bawah untuk membuka password Exit Absolut.",
+      "Urutan memiliki batas waktu 4 detik dan harus diikuti password admin yang benar.",
+      "Aktifkan layanan Timerra - Tombol Exit Absolut di Accessibility untuk memakai kombinasi saat aplikasi lain atau HDMI tampil; pemicu lama tahan Menu dihapus."
     ]
   },
   "targets": {
@@ -86,23 +86,23 @@
     }
   },
   "notes": [
-    "Server mempertahankan cadangan secret generasi sebelumnya dan memvalidasi password cadangan terhadap database sebelum memakainya.",
-    "Panel Pulihkan Akses Server memulihkan secret dengan password database yang benar tanpa reset database atau penggantian password.",
-    "Exit Absolut APK kini dibuka dengan menahan tombol Menu selama 3 detik; tombol Info dan Settings tidak lagi menjadi pemicu."
+    "Exit Absolut APK kini dipicu dengan urutan OK, OK, Panah Atas, lalu Panah Bawah.",
+    "Pemicu baru dapat digunakan saat timer aktif dan maintenance di atas aplikasi lain setelah layanan Tombol Exit Absolut di Accessibility diaktifkan; layar terkunci tetap mendukung pemicu lokal.",
+    "Pemicu lama tahan tombol Menu dihapus dan modal password tetap memakai keypad internal."
   ],
   "rollback": {
     "enabled": true,
     "strategy": "binary-preserve-data",
     "recommended": {
-      "version": "1.1.18",
-      "buildLabel": "v20260824-1357",
-      "publishedAt": "08/24/2026 14:20:42",
+      "version": "1.1.19",
+      "buildLabel": "v20260924-1150",
+      "publishedAt": "09/24/2026 12:08:56",
       "compatibility": "binary-preserve-data",
       "package": {
         "fileName": "Timerra.rar",
-        "url": "https://github.com/artphoney12/Timerra-owner/releases/download/v1.1.18/Timerra.rar",
-        "sha256": "16ba91f15e81e61b3cc1b0c3915538e5be3b610ddd248d42bd0a9341c68b9fe2",
-        "sizeBytes": 96240014,
+        "url": "https://github.com/artphoney12/Timerra-owner/releases/download/v1.1.19/Timerra.rar",
+        "sha256": "dbdf529d0da70e0bbf788d1261bb91111964ac09f5897ea95d6678fc70fd48ff",
+        "sizeBytes": 96250830,
         "compression": "rar",
         "extractor": "unrar",
         "requiresPassword": true,
@@ -110,17 +110,17 @@
       },
       "notes": [
         "Rollback otomatis mempertahankan database, config, logs, backup, export, dan cache update.",
-        "Password database Server tersimpan atomik dengan cadangan terenkripsi dan tidak kembali ke password default saat secret bermasalah.",
-        "Admin dapat menetapkan IP dan port Server utama untuk APK TV dari menu Tampilan TV di Timerra Kasir.",
-        "APK memverifikasi alamat Server baru sebelum berpindah serta dapat menemukan kembali Server yang sama melalui jaringan LAN."
+        "Server mempertahankan cadangan secret generasi sebelumnya dan memvalidasi password cadangan terhadap database sebelum memakainya.",
+        "Panel Pulihkan Akses Server memulihkan secret dengan password database yang benar tanpa reset database atau penggantian password.",
+        "Exit Absolut APK kini dibuka dengan menahan tombol Menu selama 3 detik; tombol Info dan Settings tidak lagi menjadi pemicu."
       ]
     },
     "available": []
   },
-  "signedPayload": "{\"app\":\"Timerra\",\"latestVersion\":\"1.1.19\",\"minSupportedVersion\":\"0.1.0\",\"publishedAt\":\"2026-09-24T12:08:56+07:00\",\"buildLabel\":\"v20260924-1150\",\"package\":{\"fileName\":\"Timerra.rar\",\"url\":\"https://github.com/artphoney12/Timerra-owner/releases/download/v1.1.19/Timerra.rar\",\"sha256\":\"dbdf529d0da70e0bbf788d1261bb91111964ac09f5897ea95d6678fc70fd48ff\",\"sizeBytes\":96250830,\"compression\":\"rar\",\"extractor\":\"unrar\",\"requiresPassword\":true,\"encryptedFileNames\":true},\"tvApk\":{\"versionName\":\"1.1.8\",\"versionCode\":108,\"buildLabel\":\"v20260924-1150\",\"publishedAt\":\"2026-09-24T12:08:56+07:00\",\"package\":{\"fileName\":\"TimerraTV-device-owner-debug.apk\",\"sha256\":\"82060db02acaf3b1fc454bb7ae82eb2a885c321d9e9194455a3410db837412f9\",\"sizeBytes\":12007294,\"compression\":\"apk\",\"requiresPassword\":false,\"delivery\":\"server-cache\",\"archivePath\":\"Timerra_Server_Portable\\\\apk-cache\\\\TimerraTV-device-owner-debug.apk\",\"serverMetadataPath\":\"/api/tv/apk-update\"},\"notes\":[\"Tahan Menu selama 3 detik untuk membuka password Exit Absolut pada layar terkunci.\",\"Satu kali tahan memicu satu dialog; tombol harus dilepas sebelum pemicu berikutnya.\",\"Password admin dan temporary tetap berlaku; tombol Info dan Settings tidak lagi memicu Exit Absolut.\"]},\"targets\":{\"server\":{\"portableDir\":\"Timerra_Server_Portable\",\"executable\":\"Timerra Server.exe\",\"replace\":[\"Timerra Server.exe\",\"Timerra Updater.exe\",\"web/operator/**\",\"web/server-manager/**\",\"db/migrations/**\",\"tools/**\",\"third_party/**\",\"web/report/**\",\"apk-cache/**\",\"Timerra Server Watchdog.exe\"],\"preserve\":[\"config/**\",\"database/data/**\",\"backups/**\",\"logs/**\",\"exports/**\",\"updates/**\"]},\"kasir\":{\"portableDir\":\"Timerra_Kasir_Portable\",\"executable\":\"Timerra Kasir.exe\",\"replace\":[\"Timerra Kasir.exe\",\"Timerra Updater.exe\"],\"preserve\":[\"config/**\",\"logs/**\"]},\"app\":{\"portableDir\":\"Timerra_App_Portable\",\"executable\":\"Timerra App.exe\",\"replace\":[\"Timerra App.exe\",\"Timerra Updater.exe\"],\"preserve\":[\"config/**\",\"logs/**\"]}},\"notes\":[\"Server mempertahankan cadangan secret generasi sebelumnya dan memvalidasi password cadangan terhadap database sebelum memakainya.\",\"Panel Pulihkan Akses Server memulihkan secret dengan password database yang benar tanpa reset database atau penggantian password.\",\"Exit Absolut APK kini dibuka dengan menahan tombol Menu selama 3 detik; tombol Info dan Settings tidak lagi menjadi pemicu.\"],\"rollback\":{\"enabled\":true,\"strategy\":\"binary-preserve-data\",\"recommended\":{\"version\":\"1.1.18\",\"buildLabel\":\"v20260824-1357\",\"publishedAt\":\"08/24/2026 14:20:42\",\"compatibility\":\"binary-preserve-data\",\"package\":{\"fileName\":\"Timerra.rar\",\"url\":\"https://github.com/artphoney12/Timerra-owner/releases/download/v1.1.18/Timerra.rar\",\"sha256\":\"16ba91f15e81e61b3cc1b0c3915538e5be3b610ddd248d42bd0a9341c68b9fe2\",\"sizeBytes\":96240014,\"compression\":\"rar\",\"extractor\":\"unrar\",\"requiresPassword\":true,\"encryptedFileNames\":true},\"notes\":[\"Rollback otomatis mempertahankan database, config, logs, backup, export, dan cache update.\",\"Password database Server tersimpan atomik dengan cadangan terenkripsi dan tidak kembali ke password default saat secret bermasalah.\",\"Admin dapat menetapkan IP dan port Server utama untuk APK TV dari menu Tampilan TV di Timerra Kasir.\",\"APK memverifikasi alamat Server baru sebelum berpindah serta dapat menemukan kembali Server yang sama melalui jaringan LAN.\"]},\"available\":[]}}",
+  "signedPayload": "{\"app\":\"Timerra\",\"latestVersion\":\"1.1.20\",\"minSupportedVersion\":\"0.1.0\",\"publishedAt\":\"2026-09-28T00:07:45+07:00\",\"buildLabel\":\"v20260927-1620\",\"package\":{\"fileName\":\"Timerra.rar\",\"url\":\"https://github.com/artphoney12/Timerra-owner/releases/download/v1.1.20/Timerra.rar\",\"sha256\":\"da8e84dbf40a79c4fda699240ab6a356472be299a5c289de32eddbacd0da7a9b\",\"sizeBytes\":96258526,\"compression\":\"rar\",\"extractor\":\"unrar\",\"requiresPassword\":true,\"encryptedFileNames\":true},\"tvApk\":{\"versionName\":\"1.1.9\",\"versionCode\":109,\"buildLabel\":\"v20260927-1620\",\"publishedAt\":\"2026-09-28T00:07:45+07:00\",\"package\":{\"fileName\":\"TimerraTV-device-owner-debug.apk\",\"sha256\":\"ec5093dd35573c1eb5350c496d08c48ef419d1e795ec50d3dcb89a9e2b21dcaf\",\"sizeBytes\":12488340,\"compression\":\"apk\",\"requiresPassword\":false,\"delivery\":\"server-cache\",\"archivePath\":\"Timerra_Server_Portable\\\\apk-cache\\\\TimerraTV-device-owner-debug.apk\",\"serverMetadataPath\":\"/api/tv/apk-update\"},\"notes\":[\"Tekan OK, OK, Panah Atas, lalu Panah Bawah untuk membuka password Exit Absolut.\",\"Urutan memiliki batas waktu 4 detik dan harus diikuti password admin yang benar.\",\"Aktifkan layanan Timerra - Tombol Exit Absolut di Accessibility untuk memakai kombinasi saat aplikasi lain atau HDMI tampil; pemicu lama tahan Menu dihapus.\"]},\"targets\":{\"server\":{\"portableDir\":\"Timerra_Server_Portable\",\"executable\":\"Timerra Server.exe\",\"replace\":[\"Timerra Server.exe\",\"Timerra Updater.exe\",\"web/operator/**\",\"web/server-manager/**\",\"db/migrations/**\",\"tools/**\",\"third_party/**\",\"web/report/**\",\"apk-cache/**\",\"Timerra Server Watchdog.exe\"],\"preserve\":[\"config/**\",\"database/data/**\",\"backups/**\",\"logs/**\",\"exports/**\",\"updates/**\"]},\"kasir\":{\"portableDir\":\"Timerra_Kasir_Portable\",\"executable\":\"Timerra Kasir.exe\",\"replace\":[\"Timerra Kasir.exe\",\"Timerra Updater.exe\"],\"preserve\":[\"config/**\",\"logs/**\"]},\"app\":{\"portableDir\":\"Timerra_App_Portable\",\"executable\":\"Timerra App.exe\",\"replace\":[\"Timerra App.exe\",\"Timerra Updater.exe\"],\"preserve\":[\"config/**\",\"logs/**\"]}},\"notes\":[\"Exit Absolut APK kini dipicu dengan urutan OK, OK, Panah Atas, lalu Panah Bawah.\",\"Pemicu baru dapat digunakan saat timer aktif dan maintenance di atas aplikasi lain setelah layanan Tombol Exit Absolut di Accessibility diaktifkan; layar terkunci tetap mendukung pemicu lokal.\",\"Pemicu lama tahan tombol Menu dihapus dan modal password tetap memakai keypad internal.\"],\"rollback\":{\"enabled\":true,\"strategy\":\"binary-preserve-data\",\"recommended\":{\"version\":\"1.1.19\",\"buildLabel\":\"v20260924-1150\",\"publishedAt\":\"09/24/2026 12:08:56\",\"compatibility\":\"binary-preserve-data\",\"package\":{\"fileName\":\"Timerra.rar\",\"url\":\"https://github.com/artphoney12/Timerra-owner/releases/download/v1.1.19/Timerra.rar\",\"sha256\":\"dbdf529d0da70e0bbf788d1261bb91111964ac09f5897ea95d6678fc70fd48ff\",\"sizeBytes\":96250830,\"compression\":\"rar\",\"extractor\":\"unrar\",\"requiresPassword\":true,\"encryptedFileNames\":true},\"notes\":[\"Rollback otomatis mempertahankan database, config, logs, backup, export, dan cache update.\",\"Server mempertahankan cadangan secret generasi sebelumnya dan memvalidasi password cadangan terhadap database sebelum memakainya.\",\"Panel Pulihkan Akses Server memulihkan secret dengan password database yang benar tanpa reset database atau penggantian password.\",\"Exit Absolut APK kini dibuka dengan menahan tombol Menu selama 3 detik; tombol Info dan Settings tidak lagi menjadi pemicu.\"]},\"available\":[]}}",
   "manifestSignature": {
     "algorithm": "RSA-SHA256",
     "keyId": "timerra-owner-2026-01",
-    "value": "df3VdulLGWWCIfc4CiKNax5ejJL4myM/sWA0GYBcM9IhN9P6taj3HOvBRUFh31Xa9+OT8LKHfHBAjw18RM8LRtI3wtgHThbJq5oNTLuLFSlSMyzhi0gtTQg8gfPP+g5hc+8SpKWL+vYXnTtSxTnBTpN2Tu7MwwCg9/zSYIr9U5VwJAiAhN3xLhffo5KgGHKxHSWhPnFfvu2hgkrTB4JNcrWA01lDp3oB6TUVYHZqU/A5f1jCns3JAyQZYTY2ngni9Yuz/EZL9oyvhWBwGPaIEQHYN8WGssK0MDcYHAOtbuLHoSBbzQqHAljWpiOgwFCF3HrXtfFKZjhJ5dUix6lNUudT3c1L4tFUvRKklGeppWOHE7Irs1zkj6kdtC8gjG5KvAKrb2+3Fi9FkUFRv7WZhtcokkC8uZq0+aJAEJafZGD9i4VpmS0Q0rBQG0ILESPzY9Kb6sHtFlbR0SYhkyJxSwTjWNGoJnakljgxTGWJYjvYNQsPgzi5cop1BCgM3wz3"
+    "value": "LmcavAtQYfdi0Oh5y3fN71xeSF96LL0BVcqukH3likqvVuksrLDTnnPu4fXqX87/DkEzSXn3R0KtObBeZue9PDdYslALBtOK/0Lo3upemtwG0M8kPmXKBo/8+mn2ybbubsVIy7b4UHOQz4Em87ooU+8oic1cwTPcmcrSp5S3ZUe3lKeyjzYo/PUdH6cTQqmUBVln4b71oaOKcbI7LtBExKmqU3Nxp8+hwB5Ok6v/EDKAwyMT1ipVgM/uii/6MlhoI08QZUQimtnh0Ux44E6AvnRzbVY9fItqliWPTZ+ui6pzPCYUPFnRqdrYA5vkyz0OLzUR5M+Hqj8TwOByvXLhan/OxWnNsA7qv+XZRnP/UdjiLTB27aJ+UkUmPXViGWMopF9qpHI1VY9G0f8lBWmZEI+polYgZ60/CVmXyiQPqx4hxQbF0HBrLtIkkOS2eesOt3WIE1EOWCv005ctD9tTzgFzB9af016RR6vWPJBL0lgrc/LxjL9k3HA7LJV84S7O"
   }
 }
