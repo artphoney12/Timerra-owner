@@ -1,14 +1,14 @@
 {
   "app": "Timerra",
-  "latestVersion": "1.1.23",
+  "latestVersion": "1.1.24",
   "minSupportedVersion": "0.1.0",
-  "publishedAt": "2026-12-24T22:22:08+07:00",
-  "buildLabel": "v20261224-2220",
+  "publishedAt": "2026-12-24T22:57:13+07:00",
+  "buildLabel": "v20261224-2258",
   "package": {
     "fileName": "Timerra.rar",
-    "url": "https://github.com/artphoney12/Timerra-owner/releases/download/v1.1.23/Timerra.rar",
-    "sha256": "6ae69698722f505bf75c137d28541023c0c3eebc71871d162632fb8efd290119",
-    "sizeBytes": 94729070,
+    "url": "https://github.com/artphoney12/Timerra-owner/releases/download/v1.1.24/Timerra.rar",
+    "sha256": "e56441304931cb55e91d7cae7f86f8a969353c18b6d244ed3dfb674fe720cc65",
+    "sizeBytes": 94764638,
     "compression": "rar",
     "extractor": "unrar",
     "requiresPassword": true,
@@ -64,10 +64,10 @@
     }
   },
   "notes": [
-    "Perbaikan sinkronisasi Total Shift Aktif (activeShiftRevenue, activeShiftVoids, activeShiftVoidAmount), Ringkasan Laporan Penjualan (salesSummary Billing/Cafetaria), perhitungan Void tunggal tanpa duplikat, dan sinkronisasi live systemTotal shift terbuka.",
+    "Dukungan Google Cloud OAuth Client ID & Client Secret sendiri di menu Google Drive (beserta import tempel JSON Google Cloud Console & file config/drive-oauth.json) untuk mengatasi Error 403 rate_limit_exceeded milik OAuth publik rclone, serta deteksi otomatis email akun Drive.",
+    "Perbaikan sinkronisasi Total Shift Aktif (activeShiftRevenue, activeShiftVoids, activeShiftVoidAmount), Ringkasan Laporan Penjualan (salesSummary), dan perhitungan Void tunggal.",
     "Perbaikan koneksi Timerra Kasir & Timerra App (TypeError: Failed to fetch) + dukungan CORS Private Network Access & no_proxy.",
-    "External REST API v1 lengkap (Members, Poin, Deposit, Devices/Control, Billing, Cafetaria, Reports, Shifts, Health) + Outbound Webhooks HMAC-SHA256 & konsol /api/v1/docs.",
-    "Sistem update bertanda tangan Ed25519 (timerra-rebuilt-2026-v1) tanpa rollback versi."
+    "External REST API v1 lengkap + Outbound Webhooks HMAC-SHA256 & konsol /api/v1/docs + Ed25519 manifest tanpa rollback versi."
   ],
   "tvApk": {
     "versionName": "1.1.9",
@@ -86,10 +86,10 @@
       "serverMetadataPath": "/api/tv/apk-update"
     }
   },
-  "signedPayload": "{\"app\":\"Timerra\",\"latestVersion\":\"1.1.23\",\"minSupportedVersion\":\"0.1.0\",\"publishedAt\":\"2026-12-24T22:22:08+07:00\",\"buildLabel\":\"v20261224-2220\",\"package\":{\"fileName\":\"Timerra.rar\",\"url\":\"https://github.com/artphoney12/Timerra-owner/releases/download/v1.1.23/Timerra.rar\",\"sha256\":\"6ae69698722f505bf75c137d28541023c0c3eebc71871d162632fb8efd290119\",\"sizeBytes\":94729070,\"compression\":\"rar\",\"extractor\":\"unrar\",\"requiresPassword\":true,\"encryptedFileNames\":true},\"targets\":{\"server\":{\"portableDir\":\"Timerra_Server_Portable\",\"executable\":\"Timerra Server.exe\",\"replace\":[\"Timerra Server.exe\",\"Timerra Server Watchdog.exe\",\"Timerra Updater.exe\",\"web/**\",\"db/migrations/**\",\"apk-cache/**\",\"README.txt\"],\"preserve\":[\"config/**\",\"database/data/**\",\"backups/**\",\"logs/**\",\"exports/**\",\"updates/**\"]},\"kasir\":{\"portableDir\":\"Timerra_Kasir_Portable\",\"executable\":\"Timerra Kasir.exe\",\"replace\":[\"Timerra Kasir.exe\",\"Timerra Updater.exe\",\"README.txt\"],\"preserve\":[\"config/**\",\"logs/**\"]},\"app\":{\"portableDir\":\"Timerra_App_Portable\",\"executable\":\"Timerra App.exe\",\"replace\":[\"Timerra App.exe\",\"Timerra Updater.exe\",\"README.txt\"],\"preserve\":[\"config/**\",\"logs/**\"]}},\"notes\":[\"Perbaikan sinkronisasi Total Shift Aktif (activeShiftRevenue, activeShiftVoids, activeShiftVoidAmount), Ringkasan Laporan Penjualan (salesSummary Billing/Cafetaria), perhitungan Void tunggal tanpa duplikat, dan sinkronisasi live systemTotal shift terbuka.\",\"Perbaikan koneksi Timerra Kasir & Timerra App (TypeError: Failed to fetch) + dukungan CORS Private Network Access & no_proxy.\",\"External REST API v1 lengkap (Members, Poin, Deposit, Devices/Control, Billing, Cafetaria, Reports, Shifts, Health) + Outbound Webhooks HMAC-SHA256 & konsol /api/v1/docs.\",\"Sistem update bertanda tangan Ed25519 (timerra-rebuilt-2026-v1) tanpa rollback versi.\"],\"tvApk\":{\"versionName\":\"1.1.9\",\"versionCode\":109,\"buildLabel\":\"v20260927-1620\",\"publishedAt\":\"2026-09-28T00:07:16+07:00\",\"package\":{\"fileName\":\"TimerraTV-device-owner-debug.apk\",\"url\":\"/api/tv/apk-update/download\",\"sha256\":\"ec5093dd35573c1eb5350c496d08c48ef419d1e795ec50d3dcb89a9e2b21dcaf\",\"sizeBytes\":12488340,\"compression\":\"apk\",\"requiresPassword\":false,\"delivery\":\"server-cache\",\"archivePath\":\"Timerra_Server_Portable\\\\apk-cache\\\\TimerraTV-device-owner-debug.apk\",\"serverMetadataPath\":\"/api/tv/apk-update\"}}}",
+  "signedPayload": "{\"app\":\"Timerra\",\"latestVersion\":\"1.1.24\",\"minSupportedVersion\":\"0.1.0\",\"publishedAt\":\"2026-12-24T22:57:13+07:00\",\"buildLabel\":\"v20261224-2258\",\"package\":{\"fileName\":\"Timerra.rar\",\"url\":\"https://github.com/artphoney12/Timerra-owner/releases/download/v1.1.24/Timerra.rar\",\"sha256\":\"e56441304931cb55e91d7cae7f86f8a969353c18b6d244ed3dfb674fe720cc65\",\"sizeBytes\":94764638,\"compression\":\"rar\",\"extractor\":\"unrar\",\"requiresPassword\":true,\"encryptedFileNames\":true},\"targets\":{\"server\":{\"portableDir\":\"Timerra_Server_Portable\",\"executable\":\"Timerra Server.exe\",\"replace\":[\"Timerra Server.exe\",\"Timerra Server Watchdog.exe\",\"Timerra Updater.exe\",\"web/**\",\"db/migrations/**\",\"apk-cache/**\",\"README.txt\"],\"preserve\":[\"config/**\",\"database/data/**\",\"backups/**\",\"logs/**\",\"exports/**\",\"updates/**\"]},\"kasir\":{\"portableDir\":\"Timerra_Kasir_Portable\",\"executable\":\"Timerra Kasir.exe\",\"replace\":[\"Timerra Kasir.exe\",\"Timerra Updater.exe\",\"README.txt\"],\"preserve\":[\"config/**\",\"logs/**\"]},\"app\":{\"portableDir\":\"Timerra_App_Portable\",\"executable\":\"Timerra App.exe\",\"replace\":[\"Timerra App.exe\",\"Timerra Updater.exe\",\"README.txt\"],\"preserve\":[\"config/**\",\"logs/**\"]}},\"notes\":[\"Dukungan Google Cloud OAuth Client ID & Client Secret sendiri di menu Google Drive (beserta import tempel JSON Google Cloud Console & file config/drive-oauth.json) untuk mengatasi Error 403 rate_limit_exceeded milik OAuth publik rclone, serta deteksi otomatis email akun Drive.\",\"Perbaikan sinkronisasi Total Shift Aktif (activeShiftRevenue, activeShiftVoids, activeShiftVoidAmount), Ringkasan Laporan Penjualan (salesSummary), dan perhitungan Void tunggal.\",\"Perbaikan koneksi Timerra Kasir & Timerra App (TypeError: Failed to fetch) + dukungan CORS Private Network Access & no_proxy.\",\"External REST API v1 lengkap + Outbound Webhooks HMAC-SHA256 & konsol /api/v1/docs + Ed25519 manifest tanpa rollback versi.\"],\"tvApk\":{\"versionName\":\"1.1.9\",\"versionCode\":109,\"buildLabel\":\"v20260927-1620\",\"publishedAt\":\"2026-09-28T00:07:16+07:00\",\"package\":{\"fileName\":\"TimerraTV-device-owner-debug.apk\",\"url\":\"/api/tv/apk-update/download\",\"sha256\":\"ec5093dd35573c1eb5350c496d08c48ef419d1e795ec50d3dcb89a9e2b21dcaf\",\"sizeBytes\":12488340,\"compression\":\"apk\",\"requiresPassword\":false,\"delivery\":\"server-cache\",\"archivePath\":\"Timerra_Server_Portable\\\\apk-cache\\\\TimerraTV-device-owner-debug.apk\",\"serverMetadataPath\":\"/api/tv/apk-update\"}}}",
   "manifestSignature": {
     "algorithm": "ed25519",
     "keyId": "timerra-rebuilt-2026-v1",
-    "value": "Zl9J1Rngl84ftffjyYYC3XyC2ilXsZSa92jHfcVuNbYFoU73VAWsVNUFZIUzmSxP/8kKOtyHqV/GHPO5sbD0BQ=="
+    "value": "69Dg1JLdHOey+oymXIHpUJ08qp+iZFq8+U8MKBcOPZ5MSirNQ7DAamknV027c2G8umaFbf/6Qtc0fzBg9A50DA=="
   }
 }
