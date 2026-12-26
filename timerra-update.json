@@ -1,14 +1,14 @@
 {
   "app": "Timerra",
-  "latestVersion": "1.1.28",
+  "latestVersion": "1.1.29",
   "minSupportedVersion": "0.1.0",
-  "publishedAt": "2026-12-25T03:18:05+07:00",
-  "buildLabel": "v20261225-0320",
+  "publishedAt": "2026-12-26T21:04:07+07:00",
+  "buildLabel": "v20261226-2100",
   "package": {
     "fileName": "Timerra.rar",
-    "url": "https://github.com/artphoney12/Timerra-owner/releases/download/v1.1.28/Timerra.rar",
-    "sha256": "6a194d1c5b91646d57ece9e3c140c42840df143302ab8b0fbe780e53d2940c76",
-    "sizeBytes": 95103838,
+    "url": "https://github.com/artphoney12/Timerra-owner/releases/download/v1.1.29/Timerra.rar",
+    "sha256": "2fcf4d2aa714b50536b30a5ee71c304f5f8d30ef068e80421c92a062079893ec",
+    "sizeBytes": 95127774,
     "compression": "rar",
     "extractor": "unrar",
     "requiresPassword": true,
@@ -64,12 +64,10 @@
     }
   },
   "notes": [
-    "Fitur Update 3 Lapis (Cache Disk Lokal -> Cache Server LAN -> Fallback GitHub): saat Timerra Server diperbarui, paket Timerra.rar & manifest disimpan di cache lokal Server sehingga Timerra Kasir, Timerra App, dan TV APK langsung mengambil dari cache lokal/LAN (tanpa download ulang internet) dan otomatis fallback ke GitHub jika cache lokal belum ada atau rusak.",
-    "Perbaikan kritis Member App -> Tab Beli Billing kosong: mengirim field saleOffers terurut sesuai prioritas paket pada /api/member-app/data sehingga member dapat membeli paket durasi & Jam Fix langsung dari Member App.",
-    "Perbaikan Prioritas Paket: menyinkronkan tabel package_priority otomatis saat tambah/ubah/arsip/aktifkan/batch/urutkan paket sehingga seluruh paket aktif tampil dan urutan tersimpan dengan benar.",
-    "Perbaikan Modal Detail Rekap Shift: menghitung Total Void & Penjualan Kotor akurat tanpa menggandakan baris VOID dan VOIDED.",
-    "Perbaikan Tutup Shift (USE_PHYSICAL_CASH_AT_CLOSE default aktif sesuai UI Kasir) sehingga Uang Fisik Saat Tutup & Selisih Kas tercatat akurat.",
-    "Perbaikan tampilan Riwayat Saldo ('Pakai Saldo'), grafik Metode Pembayaran di Web Report (menghitung pembayaran saldo/walletAmount), serta penggabungan riwayat Saldo & Poin di tab Riwayat Member App."
+    "Perbaikan Riwayat Pemakaian Member: baris Login member kini selalu tampil (tidak lagi tersaring karena package_type kosong) lengkap dengan nama paket yang dipakai, TV tujuan, durasi, serta catatan jam mulai -> estimasi selesai (WIB/WITA/WIT).",
+    "Pencatatan lengkap seluruh aktivitas pemakaian TV member: Logout member, Auto logout (waktu habis), Lanjut paket otomatis, Stop billing paksa, Pindah TV, Pulihkan billing, serta Isi paket / Hadiah Event yang langsung memperpanjang TV aktif kini mencatat rentang jam pemakaian (mulai -> selesai), durasi terpakai, dan sisa durasi.",
+    "Backfill otomatis riwayat sesi lama saat server start: melengkapi baris Login member lama yang sebelumnya tersembunyi serta memulihkan catatan jam pemakaian dari tabel member_sessions agar jejak pemakaian hari-hari sebelumnya langsung terlihat.",
+    "Perbaikan tampilan Paket Dimiliki & Header Detail Member: menampilkan keterangan 'Sedang main di TV-XX (sisa HH:MM:SS - estimasi selesai ...)' dan status paket 'Sedang Dipakai (TV-XX)' agar paket yang sedang berjalan tidak terlihat seolah-olah habis."
   ],
   "tvApk": {
     "versionName": "1.1.9",
@@ -88,10 +86,10 @@
       "serverMetadataPath": "/api/tv/apk-update"
     }
   },
-  "signedPayload": "{\"app\":\"Timerra\",\"latestVersion\":\"1.1.28\",\"minSupportedVersion\":\"0.1.0\",\"publishedAt\":\"2026-12-25T03:18:05+07:00\",\"buildLabel\":\"v20261225-0320\",\"package\":{\"fileName\":\"Timerra.rar\",\"url\":\"https://github.com/artphoney12/Timerra-owner/releases/download/v1.1.28/Timerra.rar\",\"sha256\":\"6a194d1c5b91646d57ece9e3c140c42840df143302ab8b0fbe780e53d2940c76\",\"sizeBytes\":95103838,\"compression\":\"rar\",\"extractor\":\"unrar\",\"requiresPassword\":true,\"encryptedFileNames\":true},\"targets\":{\"server\":{\"portableDir\":\"Timerra_Server_Portable\",\"executable\":\"Timerra Server.exe\",\"replace\":[\"Timerra Server.exe\",\"Timerra Server Watchdog.exe\",\"Timerra Updater.exe\",\"web/**\",\"db/migrations/**\",\"apk-cache/**\",\"README.txt\"],\"preserve\":[\"config/**\",\"database/data/**\",\"backups/**\",\"logs/**\",\"exports/**\",\"updates/**\"]},\"kasir\":{\"portableDir\":\"Timerra_Kasir_Portable\",\"executable\":\"Timerra Kasir.exe\",\"replace\":[\"Timerra Kasir.exe\",\"Timerra Updater.exe\",\"README.txt\"],\"preserve\":[\"config/**\",\"logs/**\"]},\"app\":{\"portableDir\":\"Timerra_App_Portable\",\"executable\":\"Timerra App.exe\",\"replace\":[\"Timerra App.exe\",\"Timerra Updater.exe\",\"README.txt\"],\"preserve\":[\"config/**\",\"logs/**\"]}},\"notes\":[\"Fitur Update 3 Lapis (Cache Disk Lokal -> Cache Server LAN -> Fallback GitHub): saat Timerra Server diperbarui, paket Timerra.rar & manifest disimpan di cache lokal Server sehingga Timerra Kasir, Timerra App, dan TV APK langsung mengambil dari cache lokal/LAN (tanpa download ulang internet) dan otomatis fallback ke GitHub jika cache lokal belum ada atau rusak.\",\"Perbaikan kritis Member App -> Tab Beli Billing kosong: mengirim field saleOffers terurut sesuai prioritas paket pada /api/member-app/data sehingga member dapat membeli paket durasi & Jam Fix langsung dari Member App.\",\"Perbaikan Prioritas Paket: menyinkronkan tabel package_priority otomatis saat tambah/ubah/arsip/aktifkan/batch/urutkan paket sehingga seluruh paket aktif tampil dan urutan tersimpan dengan benar.\",\"Perbaikan Modal Detail Rekap Shift: menghitung Total Void & Penjualan Kotor akurat tanpa menggandakan baris VOID dan VOIDED.\",\"Perbaikan Tutup Shift (USE_PHYSICAL_CASH_AT_CLOSE default aktif sesuai UI Kasir) sehingga Uang Fisik Saat Tutup & Selisih Kas tercatat akurat.\",\"Perbaikan tampilan Riwayat Saldo ('Pakai Saldo'), grafik Metode Pembayaran di Web Report (menghitung pembayaran saldo/walletAmount), serta penggabungan riwayat Saldo & Poin di tab Riwayat Member App.\"],\"tvApk\":{\"versionName\":\"1.1.9\",\"versionCode\":109,\"buildLabel\":\"v20260927-1620\",\"publishedAt\":\"2026-09-28T00:07:16+07:00\",\"package\":{\"fileName\":\"TimerraTV-device-owner-debug.apk\",\"url\":\"/api/tv/apk-update/download\",\"sha256\":\"ec5093dd35573c1eb5350c496d08c48ef419d1e795ec50d3dcb89a9e2b21dcaf\",\"sizeBytes\":12488340,\"compression\":\"apk\",\"requiresPassword\":false,\"delivery\":\"server-cache\",\"archivePath\":\"Timerra_Server_Portable\\\\apk-cache\\\\TimerraTV-device-owner-debug.apk\",\"serverMetadataPath\":\"/api/tv/apk-update\"}}}",
+  "signedPayload": "{\"app\":\"Timerra\",\"latestVersion\":\"1.1.29\",\"minSupportedVersion\":\"0.1.0\",\"publishedAt\":\"2026-12-26T21:04:07+07:00\",\"buildLabel\":\"v20261226-2100\",\"package\":{\"fileName\":\"Timerra.rar\",\"url\":\"https://github.com/artphoney12/Timerra-owner/releases/download/v1.1.29/Timerra.rar\",\"sha256\":\"2fcf4d2aa714b50536b30a5ee71c304f5f8d30ef068e80421c92a062079893ec\",\"sizeBytes\":95127774,\"compression\":\"rar\",\"extractor\":\"unrar\",\"requiresPassword\":true,\"encryptedFileNames\":true},\"targets\":{\"server\":{\"portableDir\":\"Timerra_Server_Portable\",\"executable\":\"Timerra Server.exe\",\"replace\":[\"Timerra Server.exe\",\"Timerra Server Watchdog.exe\",\"Timerra Updater.exe\",\"web/**\",\"db/migrations/**\",\"apk-cache/**\",\"README.txt\"],\"preserve\":[\"config/**\",\"database/data/**\",\"backups/**\",\"logs/**\",\"exports/**\",\"updates/**\"]},\"kasir\":{\"portableDir\":\"Timerra_Kasir_Portable\",\"executable\":\"Timerra Kasir.exe\",\"replace\":[\"Timerra Kasir.exe\",\"Timerra Updater.exe\",\"README.txt\"],\"preserve\":[\"config/**\",\"logs/**\"]},\"app\":{\"portableDir\":\"Timerra_App_Portable\",\"executable\":\"Timerra App.exe\",\"replace\":[\"Timerra App.exe\",\"Timerra Updater.exe\",\"README.txt\"],\"preserve\":[\"config/**\",\"logs/**\"]}},\"notes\":[\"Perbaikan Riwayat Pemakaian Member: baris Login member kini selalu tampil (tidak lagi tersaring karena package_type kosong) lengkap dengan nama paket yang dipakai, TV tujuan, durasi, serta catatan jam mulai -> estimasi selesai (WIB/WITA/WIT).\",\"Pencatatan lengkap seluruh aktivitas pemakaian TV member: Logout member, Auto logout (waktu habis), Lanjut paket otomatis, Stop billing paksa, Pindah TV, Pulihkan billing, serta Isi paket / Hadiah Event yang langsung memperpanjang TV aktif kini mencatat rentang jam pemakaian (mulai -> selesai), durasi terpakai, dan sisa durasi.\",\"Backfill otomatis riwayat sesi lama saat server start: melengkapi baris Login member lama yang sebelumnya tersembunyi serta memulihkan catatan jam pemakaian dari tabel member_sessions agar jejak pemakaian hari-hari sebelumnya langsung terlihat.\",\"Perbaikan tampilan Paket Dimiliki & Header Detail Member: menampilkan keterangan 'Sedang main di TV-XX (sisa HH:MM:SS - estimasi selesai ...)' dan status paket 'Sedang Dipakai (TV-XX)' agar paket yang sedang berjalan tidak terlihat seolah-olah habis.\"],\"tvApk\":{\"versionName\":\"1.1.9\",\"versionCode\":109,\"buildLabel\":\"v20260927-1620\",\"publishedAt\":\"2026-09-28T00:07:16+07:00\",\"package\":{\"fileName\":\"TimerraTV-device-owner-debug.apk\",\"url\":\"/api/tv/apk-update/download\",\"sha256\":\"ec5093dd35573c1eb5350c496d08c48ef419d1e795ec50d3dcb89a9e2b21dcaf\",\"sizeBytes\":12488340,\"compression\":\"apk\",\"requiresPassword\":false,\"delivery\":\"server-cache\",\"archivePath\":\"Timerra_Server_Portable\\\\apk-cache\\\\TimerraTV-device-owner-debug.apk\",\"serverMetadataPath\":\"/api/tv/apk-update\"}}}",
   "manifestSignature": {
     "algorithm": "ed25519",
     "keyId": "timerra-rebuilt-2026-v1",
-    "value": "I/EMRj/5Ao34FONGn4qJZhXXzgNlQOU111WnBe7mGpC7pAon3GaZFZbLzRGpUYggCBc1dLWj5F1LkF9vX3etDQ=="
+    "value": "PV/wpME8xbF4hBEuwp/7VEGrS08mf2X9/pAqA8XBcnWLa6meykUBGP7irqFTp2QnN2uaOD3MztWhtZf1c6YrCw=="
   }
 }
