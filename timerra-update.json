@@ -1,14 +1,14 @@
 {
   "app": "Timerra",
-  "latestVersion": "1.1.31",
+  "latestVersion": "1.1.32",
   "minSupportedVersion": "0.1.0",
-  "publishedAt": "2026-12-26T23:18:32+07:00",
-  "buildLabel": "v20261226-2320",
+  "publishedAt": "2026-12-27T19:56:12+07:00",
+  "buildLabel": "v20261227-1955",
   "package": {
     "fileName": "Timerra.rar",
-    "url": "https://github.com/artphoney12/Timerra-owner/releases/download/v1.1.31/Timerra.rar",
-    "sha256": "7d0deb8e41329dc0deec87ba8ba051238333b319d4fe7496e25285482c997df2",
-    "sizeBytes": 95247246,
+    "url": "https://github.com/artphoney12/Timerra-owner/releases/download/v1.1.32/Timerra.rar",
+    "sha256": "512885aadc6379f03d2375ae48b2fad24aa9e8fdb72650cd973ebdd2b5a51e14",
+    "sizeBytes": 95254190,
     "compression": "rar",
     "extractor": "unrar",
     "requiresPassword": true,
@@ -64,9 +64,9 @@
     }
   },
   "notes": [
-    "Fix tampilan versi lama di Login Screen Kasir, Member App, Web Report, dan Server Manager: /health kini menyertakan systemVersion & systemBuildLabel secara live, fallback normalizeSystemRelease membaca versi terbaru sejak sebelum login, serta seluruh label versi HTML disinkronkan otomatis setiap rilis.",
-    "Fix tombol Keluar (Logout) & ganti user setelah Tutup Shift di Timerra Kasir (1A): klik Tutup pada rekap Tutup Shift atau klik Keluar kini langsung membersihkan sesi, modal, timer, dan seluruh state aplikasi secara penuh lalu kembali ke Login Screen siap dipakai kasir shift berikutnya tanpa perlu force-restart EXE.",
-    "Fix perintah Mulai Ulang Kasir & Mulai Ulang App dari Server Manager: menambahkan perintah native restart_client_app di Timerra Kasir.exe & Timerra App.exe yang menutup & membuka ulang aplikasi secara bersih khusus saat dipicu dari Server Manager (dengan proteksi baseline agar tidak restart mendadak saat baru dibuka)."
+    "Fix paket nonaktif masih muncul di tampilan Jual Billing / Member / Member App: saleOffers di backend (build_app_data & build_member_app_data) serta filter UI Kasir & Member App kini ketat hanya menampilkan paket aktif dan kategori aktif, sementara menu Admin Paket Nonaktif tetap utuh untuk re-aktivasi.",
+    "Fix kritis paket waktu member & hadiah Event Kado Natal hilang saat kasir klik Stop Billing: force_stop_device kini selalu mengembalikan sisa durasi (dan sisa jadwal Jam Fix) ke member_packages persis seperti perilaku asli Timerra dan janji dialog konfirmasi Kasir, serta mencatat 'Sisa disimpan: ...' pada transaksi.",
+    "Fix pembagian sisa waktu multi-paket pada restore_member_remaining_duration: setiap paket (mis. 5 JAM + Hadiah Kado Natal 3 Jam) kini dikembalikan sesuai alokasi aslinya masing-masing dengan masa aktif tetap terjaga, serta perbaikan separator karakter rusak di kartu paket Member App."
   ],
   "tvApk": {
     "versionName": "1.1.9",
@@ -85,10 +85,10 @@
       "serverMetadataPath": "/api/tv/apk-update"
     }
   },
-  "signedPayload": "{\"app\":\"Timerra\",\"latestVersion\":\"1.1.31\",\"minSupportedVersion\":\"0.1.0\",\"publishedAt\":\"2026-12-26T23:18:32+07:00\",\"buildLabel\":\"v20261226-2320\",\"package\":{\"fileName\":\"Timerra.rar\",\"url\":\"https://github.com/artphoney12/Timerra-owner/releases/download/v1.1.31/Timerra.rar\",\"sha256\":\"7d0deb8e41329dc0deec87ba8ba051238333b319d4fe7496e25285482c997df2\",\"sizeBytes\":95247246,\"compression\":\"rar\",\"extractor\":\"unrar\",\"requiresPassword\":true,\"encryptedFileNames\":true},\"targets\":{\"server\":{\"portableDir\":\"Timerra_Server_Portable\",\"executable\":\"Timerra Server.exe\",\"replace\":[\"Timerra Server.exe\",\"Timerra Server Watchdog.exe\",\"Timerra Updater.exe\",\"web/**\",\"db/migrations/**\",\"apk-cache/**\",\"README.txt\"],\"preserve\":[\"config/**\",\"database/data/**\",\"backups/**\",\"logs/**\",\"exports/**\",\"updates/**\"]},\"kasir\":{\"portableDir\":\"Timerra_Kasir_Portable\",\"executable\":\"Timerra Kasir.exe\",\"replace\":[\"Timerra Kasir.exe\",\"Timerra Updater.exe\",\"README.txt\"],\"preserve\":[\"config/**\",\"logs/**\"]},\"app\":{\"portableDir\":\"Timerra_App_Portable\",\"executable\":\"Timerra App.exe\",\"replace\":[\"Timerra App.exe\",\"Timerra Updater.exe\",\"README.txt\"],\"preserve\":[\"config/**\",\"logs/**\"]}},\"notes\":[\"Fix tampilan versi lama di Login Screen Kasir, Member App, Web Report, dan Server Manager: /health kini menyertakan systemVersion & systemBuildLabel secara live, fallback normalizeSystemRelease membaca versi terbaru sejak sebelum login, serta seluruh label versi HTML disinkronkan otomatis setiap rilis.\",\"Fix tombol Keluar (Logout) & ganti user setelah Tutup Shift di Timerra Kasir (1A): klik Tutup pada rekap Tutup Shift atau klik Keluar kini langsung membersihkan sesi, modal, timer, dan seluruh state aplikasi secara penuh lalu kembali ke Login Screen siap dipakai kasir shift berikutnya tanpa perlu force-restart EXE.\",\"Fix perintah Mulai Ulang Kasir & Mulai Ulang App dari Server Manager: menambahkan perintah native restart_client_app di Timerra Kasir.exe & Timerra App.exe yang menutup & membuka ulang aplikasi secara bersih khusus saat dipicu dari Server Manager (dengan proteksi baseline agar tidak restart mendadak saat baru dibuka).\"],\"tvApk\":{\"versionName\":\"1.1.9\",\"versionCode\":109,\"buildLabel\":\"v20260927-1620\",\"publishedAt\":\"2026-09-28T00:07:16+07:00\",\"package\":{\"fileName\":\"TimerraTV-device-owner-debug.apk\",\"url\":\"/api/tv/apk-update/download\",\"sha256\":\"ec5093dd35573c1eb5350c496d08c48ef419d1e795ec50d3dcb89a9e2b21dcaf\",\"sizeBytes\":12488340,\"compression\":\"apk\",\"requiresPassword\":false,\"delivery\":\"server-cache\",\"archivePath\":\"Timerra_Server_Portable\\\\apk-cache\\\\TimerraTV-device-owner-debug.apk\",\"serverMetadataPath\":\"/api/tv/apk-update\"}}}",
+  "signedPayload": "{\"app\":\"Timerra\",\"latestVersion\":\"1.1.32\",\"minSupportedVersion\":\"0.1.0\",\"publishedAt\":\"2026-12-27T19:56:12+07:00\",\"buildLabel\":\"v20261227-1955\",\"package\":{\"fileName\":\"Timerra.rar\",\"url\":\"https://github.com/artphoney12/Timerra-owner/releases/download/v1.1.32/Timerra.rar\",\"sha256\":\"512885aadc6379f03d2375ae48b2fad24aa9e8fdb72650cd973ebdd2b5a51e14\",\"sizeBytes\":95254190,\"compression\":\"rar\",\"extractor\":\"unrar\",\"requiresPassword\":true,\"encryptedFileNames\":true},\"targets\":{\"server\":{\"portableDir\":\"Timerra_Server_Portable\",\"executable\":\"Timerra Server.exe\",\"replace\":[\"Timerra Server.exe\",\"Timerra Server Watchdog.exe\",\"Timerra Updater.exe\",\"web/**\",\"db/migrations/**\",\"apk-cache/**\",\"README.txt\"],\"preserve\":[\"config/**\",\"database/data/**\",\"backups/**\",\"logs/**\",\"exports/**\",\"updates/**\"]},\"kasir\":{\"portableDir\":\"Timerra_Kasir_Portable\",\"executable\":\"Timerra Kasir.exe\",\"replace\":[\"Timerra Kasir.exe\",\"Timerra Updater.exe\",\"README.txt\"],\"preserve\":[\"config/**\",\"logs/**\"]},\"app\":{\"portableDir\":\"Timerra_App_Portable\",\"executable\":\"Timerra App.exe\",\"replace\":[\"Timerra App.exe\",\"Timerra Updater.exe\",\"README.txt\"],\"preserve\":[\"config/**\",\"logs/**\"]}},\"notes\":[\"Fix paket nonaktif masih muncul di tampilan Jual Billing / Member / Member App: saleOffers di backend (build_app_data & build_member_app_data) serta filter UI Kasir & Member App kini ketat hanya menampilkan paket aktif dan kategori aktif, sementara menu Admin Paket Nonaktif tetap utuh untuk re-aktivasi.\",\"Fix kritis paket waktu member & hadiah Event Kado Natal hilang saat kasir klik Stop Billing: force_stop_device kini selalu mengembalikan sisa durasi (dan sisa jadwal Jam Fix) ke member_packages persis seperti perilaku asli Timerra dan janji dialog konfirmasi Kasir, serta mencatat 'Sisa disimpan: ...' pada transaksi.\",\"Fix pembagian sisa waktu multi-paket pada restore_member_remaining_duration: setiap paket (mis. 5 JAM + Hadiah Kado Natal 3 Jam) kini dikembalikan sesuai alokasi aslinya masing-masing dengan masa aktif tetap terjaga, serta perbaikan separator karakter rusak di kartu paket Member App.\"],\"tvApk\":{\"versionName\":\"1.1.9\",\"versionCode\":109,\"buildLabel\":\"v20260927-1620\",\"publishedAt\":\"2026-09-28T00:07:16+07:00\",\"package\":{\"fileName\":\"TimerraTV-device-owner-debug.apk\",\"url\":\"/api/tv/apk-update/download\",\"sha256\":\"ec5093dd35573c1eb5350c496d08c48ef419d1e795ec50d3dcb89a9e2b21dcaf\",\"sizeBytes\":12488340,\"compression\":\"apk\",\"requiresPassword\":false,\"delivery\":\"server-cache\",\"archivePath\":\"Timerra_Server_Portable\\\\apk-cache\\\\TimerraTV-device-owner-debug.apk\",\"serverMetadataPath\":\"/api/tv/apk-update\"}}}",
   "manifestSignature": {
     "algorithm": "ed25519",
     "keyId": "timerra-rebuilt-2026-v1",
-    "value": "e7qtxsCe4bfZYr7yYjvWe1bDtjT6GG6HXBui4yoG55VaCBtN+EswOa4wwqdWIrFxAfmVEznJYJp4b2xFb/UdAg=="
+    "value": "MsA4ql2GJMHeUzRCfHnB1cx9Ee/XVGlWvM0Cr7CI4PpJTdw6Vk3kfInQy1RFG5tGdhocb8VipILwb0OvfTNSAA=="
   }
 }
